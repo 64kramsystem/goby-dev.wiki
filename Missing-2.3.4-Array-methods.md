@@ -1,0 +1,122 @@
+To verify, and merge duplicates:
+
+- [ ] &
+- [ ] *
+- [ ] +
+- [ ] -
+- [ ] <<
+- [x] []
+- [x] []=
+- [ ] all?
+- [ ] any?
+- [ ] assoc
+- [x] at
+- [ ] bsearch
+- [ ] bsearch_index
+- [ ] chunk
+- [ ] chunk_while
+- [x] clear
+- [ ] collect
+- [ ] collect!
+- [ ] collect_concat
+- [ ] combination
+- [ ] compact
+- [ ] compact!
+- [x] concat
+- [x] count
+- [ ] cycle
+- [ ] delete
+- [ ] delete_at
+- [ ] delete_if
+- [ ] detect
+- [ ] dig
+- [ ] drop
+- [ ] drop_while
+- [x] each
+- [ ] each_cons
+- [ ] each_entry
+- [x] each_index
+- [ ] each_slice
+- [ ] each_with_index
+- [ ] each_with_object
+- [x] empty?
+- [ ] entries
+- [ ] fetch
+- [ ] fill
+- [ ] find
+- [ ] find_all
+- [ ] find_index
+- [x] first
+- [ ] flat_map
+- [x] flatten
+- [ ] flatten!
+- [ ] grep
+- [ ] grep_v
+- [ ] group_by
+- [ ] include?
+- [ ] index
+- [ ] inject
+- [ ] insert
+- [x] join
+- [ ] keep_if
+- [x] last
+- [ ] lazy
+- [x] length
+- [x] map
+- [ ] map!
+- [ ] max
+- [ ] max_by
+- [ ] member?
+- [ ] min
+- [ ] min_by
+- [ ] minmax
+- [ ] minmax_by
+- [ ] none?
+- [ ] one?
+- [ ] pack
+- [ ] partition
+- [ ] permutation
+- [x] pop
+- [ ] product
+- [x] push
+- [ ] rassoc
+- [x] reduce
+- [ ] reject
+- [ ] reject!
+- [ ] repeated_combination
+- [ ] repeated_permutation
+- [ ] replace
+- [ ] reverse
+- [ ] reverse!
+- [ ] reverse_each
+- [ ] rindex
+- [x] rotate
+- [ ] rotate!
+- [ ] sample
+- [x] select
+- [ ] select!
+- [x] shift
+- [ ] shuffle
+- [ ] shuffle!
+- [ ] size
+- [ ] slice
+- [ ] slice!
+- [ ] slice_after
+- [ ] slice_before
+- [ ] slice_when
+- [ ] sort
+- [ ] sort!
+- [ ] sort_by
+- [ ] sort_by!
+- [ ] take
+- [ ] take_while
+- [ ] to_a
+- [ ] to_ary
+- [ ] to_h
+- [ ] transpose
+- [ ] uniq
+- [ ] uniq!
+- [ ] unshift
+- [ ] values_at
+- [ ] zip
+- [ ] |
