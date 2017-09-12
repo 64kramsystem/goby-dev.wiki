@@ -2,7 +2,7 @@ To verify, and merge duplicates:
 
 - [ ] &
 - [ ] *: rather simple, but must support also join-like functionality
-- [ ] +
+- [x] +
 - [ ] -
 - [ ] <<
 - [x] []
