@@ -26,7 +26,7 @@ To verify, and merge duplicates:
 - [x] count
 - [ ] cycle
 - [ ] delete
-- [ ] delete_at
+- [x] delete_at
 - [ ] delete_if
 - [ ] detect
 - [ ] dig
