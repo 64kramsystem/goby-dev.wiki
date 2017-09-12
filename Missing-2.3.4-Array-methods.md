@@ -116,7 +116,7 @@ To verify, and merge duplicates:
 - [ ] transpose
 - [ ] uniq
 - [ ] uniq!
-- [ ] unshift
+- [x] unshift
 - [ ] values_at
 - [ ] zip
 - [ ] |
