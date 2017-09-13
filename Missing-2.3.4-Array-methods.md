@@ -1,14 +1,14 @@
 To verify, and merge duplicates:
 
 - [ ] &
-- [ ] *: rather simple, but must support also join-like functionality
+- [ ] *
 - [x] +
 - [ ] -
 - [ ] <<
 - [x] []
 - [x] []=
 - [ ] all?
-- [ ] any?
+- [ ] any?: to implement no-block invocation
 - [ ] assoc
 - [x] at
 - [ ] bsearch
