@@ -117,6 +117,6 @@ To verify, and merge duplicates:
 - [ ] uniq
 - [ ] uniq!
 - [x] unshift
-- [ ] values_at: rather simple; requires range addressing
+- [ ] values_at: to implement range addressing
 - [ ] zip
 - [ ] |
