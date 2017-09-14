@@ -86,7 +86,7 @@ To verify, and merge duplicates:
 - [ ] repeated_combination
 - [ ] repeated_permutation
 - [ ] replace
-- [ ] reverse
+- [x] reverse
 - [ ] reverse!
 - [ ] reverse_each
 - [ ] rindex
