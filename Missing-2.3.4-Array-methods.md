@@ -2,7 +2,7 @@ To verify, and merge duplicates:
 
 - [ ] &
 - [ ] -
-- [ ] <<
+- [ ] **<<**
 - [ ] all?
 - [ ] any?: to implement no-block invocation
 - [ ] assoc
