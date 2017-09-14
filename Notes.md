@@ -1,1 +1,3 @@
-- file issue about `at()` reimplementing `[]()`, instead of using a common function
+- issue: add getting started tabs note; config linter to raise an error
+- issue: codeclimate: skip file
+- proposal PR: merge `at()` with `[]()`
