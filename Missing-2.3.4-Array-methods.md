@@ -88,7 +88,7 @@ To verify, and merge duplicates:
 - [ ] replace
 - [x] reverse
 - [ ] reverse!
-- [ ] reverse_each
+- [x] reverse_each
 - [ ] rindex
 - [x] rotate
 - [ ] rotate!
