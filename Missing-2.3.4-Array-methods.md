@@ -1,7 +1,6 @@
 To verify, and merge duplicates:
 
 - [ ] &
-- [ ] *
 - [ ] -
 - [ ] <<
 - [ ] all?
